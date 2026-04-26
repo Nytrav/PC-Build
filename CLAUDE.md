@@ -55,8 +55,9 @@ Always check the Infrastructure Index before doing infrastructure work.
 
 ## Repository
 
-- **GitHub**: `nyitray/PC-Build` (TBD — pending fresh PAT, old one was exposed in chat)
-- **Local working dir**: `~/Documents/Claude/Projects/PC Build`
+- **GitHub**: `Nytrav/PC-Build` — https://github.com/Nytrav/PC-Build
+- **Local viewing/editing dir**: `~/Documents/Claude/Projects/PC Build` (iCloud-managed — DO NOT git here, see DECISION-006)
+- **Recommended git working clone**: `~/code/PC-Build/` (or any non-iCloud path)
 
 ## Aliases for This Project
 
